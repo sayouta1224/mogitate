@@ -1,0 +1,78 @@
+body, textarea, input {
+    color: #4c4c4c;
+}
+
+.app {
+    background-color: #f8f8f8;
+}
+
+.header {
+    margin: 0 auto;
+    padding: 5px 30px;
+    background-color: #fff
+}
+
+.header__logo {
+    color: #f5c900;
+    text-decoration: none;
+    font-size: 30px;
+    font-family: Monotype Corsiva;
+    font-weight: lighter;
+}
+
+.content {
+    height: 100%;
+    margin: 0 auto;
+}
+
+textarea, input, select {
+    height: 40px;
+    padding: 5px;
+    border-radius: 3px;
+    border: 1px solid #d5d5d5;
+    background-color: #fff;
+}
+
+textarea::placeholder,
+input::placeholder {
+    color: #ebebeb;
+}
+
+.form__required {
+    margin-left: 8px;
+    padding: 0 4px;
+    background-color: #ff0000;
+    color: #f8f8f8;
+}
+
+.error-message {
+    color: #ff0000;
+}
+
+.btn-inner {
+    margin-top: 15px;
+    display:flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.back-btn {
+    width: 30%;
+    height: 40px;
+    background-color: #e1dfde;
+    border-radius: 3px;
+    border: none;
+    text-decoration: none;
+    color: #4c4c4c;
+    text-align: center;
+    vertical-align: middle;
+    display: inline-block;
+}
+
+.send-btn {
+    width: 30%;
+    height: 40px;
+    background-color: #f5c900;
+    border-radius: 3px;
+    border: none;
+}

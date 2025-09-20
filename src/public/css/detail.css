@@ -1,0 +1,77 @@
+.detail-form {
+    margin: 0 auto;
+    padding: 70px;
+    width: 55%;
+    height: 100%;
+}
+
+.detail-form__inner {
+    width: 100%;
+}
+
+.detail-form__heading {
+    margin-bottom: 10px;
+}
+
+.detail__heading {
+    color: #359cfc;
+
+}
+
+.detail-form__content {
+    height: 100%;
+}
+
+.detail-form__groups {
+    width: 100%;
+    height: 60%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.detail-form__input-image {
+    border: none;
+    background: #f8f8f8;
+}
+
+.detail-form__groups-left {
+    width: 47%;
+}
+
+.detail-form__groups-right {
+    width: 47%;
+}
+
+.detail-form__name-input, .detail-form__price-input {
+    margin: 10px 0 30px;
+    width: 100%;
+}
+
+.detail-form__season-inputs {
+    display: flex;
+    margin-top: 10px;
+}
+
+.detail-form__season-input {
+    cursor: pointer;
+    margin-right: 8px;
+    width: 24px;
+    height: 24px;
+    border: 1px solid #4c4c4c;
+    border-radius: 50%;
+}
+
+.season-label {
+    align-items: center;
+    margin-right: 60px;
+}
+
+.detail-form__textarea {
+    margin-top: 10px;
+    width: 100%;
+    height: 150px;
+}
+
+.delete-btn {
+    color: #ff0000;
+}

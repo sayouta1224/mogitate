@@ -1,0 +1,60 @@
+.register-form {
+    margin: 0 auto;
+    padding: 70px;
+    width: 55%;
+    height: 100%;
+}
+
+.register-form__inner {
+    width: 100%;
+}
+
+.register-form__group {
+    margin-top: 20px;
+}
+
+.register-form__multiple {
+    margin-left: 8px;
+    color: #ff0000;
+}
+
+.register-form__input input {
+    margin-top: 10px;
+    width: 100%;
+    height: 34px;
+}
+
+.register-form__input-image {
+    border: none;
+    background: #f8f8f8;
+}
+
+.preview-img {
+    width: 50%;
+    height: 50%;
+}
+
+.register-form__season-inputs {
+    display: flex;
+    margin-top: 10px;
+}
+
+.register-form__season-input {
+    cursor: pointer;
+    margin-right: 8px;
+    width: 24px;
+    height: 24px;
+    border: 1px solid #4c4c4c;
+    border-radius: 50%;
+}
+
+.season-label {
+    align-items: center;
+    margin-right: 64px;
+}
+
+.register-form__textarea {
+    margin-top: 10px;
+    width: 100%;
+    height: 150px;
+}
